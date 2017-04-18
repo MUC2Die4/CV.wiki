@@ -17,13 +17,9 @@
 * Hypertext Markup Language (HTML).
 * Electric Circuits.
 
-### Qualification?
+## Qualification?
 * Matriculation (The Punjab School Township Branch) 
 **Score: 84.15%**
 * Fsc Pre Engineering (Forman Christian College)
 **Score: 80.90%**
 * IELTS **Score: 7.3**
-
-**Address**: House No. XX, Block. XX, Johar Town, Lahore.
-**Contact No**: 03068799094
-**Email Address**: muhammadusamachaudhry.muc@gmail.com
